@@ -37,6 +37,8 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'auth_api',
+    'drf_spectacular'
 ]
 
 MIDDLEWARE = [
@@ -48,6 +50,9 @@ MIDDLEWARE = [
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
 ]
+REST_FRAMEWORK = {
+    'DEFAULT_SCHEMA_CLASS': 'drf_spectacular.openapi.AutoSchema',
+}
 
 ROOT_URLCONF = 'auth.urls'
 
@@ -65,6 +70,12 @@ TEMPLATES = [
         },
     },
 ]
+def_spectacular = {
+    'TITLE': 'Auth Stack',
+    'DESCRIPTION': 'Auth stack API ensures secure logins with different methods with celery background jobs to send emails',
+    'VERSION': '1.0.0',
+    'SERVE_INCLUDE_SCHEMA': True,
+}
 
 WSGI_APPLICATION = 'auth.wsgi.application'
 
