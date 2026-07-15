@@ -1,1 +1,3 @@
 authenv/
+*.sqlite3
+auth_api/*.sqlite3

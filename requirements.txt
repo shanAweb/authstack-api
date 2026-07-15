@@ -9,6 +9,7 @@ click-plugins==1.1.1.2
 click-repl==0.3.0
 Django==6.0.7
 djangorestframework==3.17.1
+djangorestframework_simplejwt==5.5.1
 drf-spectacular==0.30.0
 inflection==0.5.1
 jsonschema==4.26.0
@@ -16,6 +17,7 @@ jsonschema-specifications==2025.9.1
 kombu==5.6.2
 packaging==26.2
 prompt_toolkit==3.0.52
+PyJWT==2.13.0
 python-dateutil==2.9.0.post0
 PyYAML==6.0.3
 redis==8.0.1
